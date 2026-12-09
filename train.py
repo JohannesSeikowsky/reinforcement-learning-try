@@ -16,7 +16,7 @@ TRAIN_SEED = 0  # evaluate.py uses a different seed, so test puzzles are never t
 def parse_args() -> argparse.Namespace:
     """Read command-line options."""
     parser = argparse.ArgumentParser()
-    parser.add_argument("--model", default="Qwen/Qwen3.5-2B")
+    parser.add_argument("--model", default="Qwen/Qwen3.5-0.8B")
     parser.add_argument("--output-dir", default="outputs/run")
     parser.add_argument("--number-count", type=int, default=4, help="numbers per puzzle (difficulty)")
     parser.add_argument("--steps", type=int, default=300)

@@ -13,7 +13,7 @@ EVAL_SEED = 12345  # training uses other seeds, so these puzzles are never seen 
 def parse_args() -> argparse.Namespace:
     """Read command-line options."""
     parser = argparse.ArgumentParser()
-    parser.add_argument("--model", default="Qwen/Qwen3.5-2B")
+    parser.add_argument("--model", default="Qwen/Qwen3.5-0.8B")
     parser.add_argument("--adapter", default=None, help="folder of a trained LoRA adapter")
     parser.add_argument("--number-count", type=int, default=4, help="numbers per puzzle (difficulty)")
     parser.add_argument("--num-puzzles", type=int, default=100)
