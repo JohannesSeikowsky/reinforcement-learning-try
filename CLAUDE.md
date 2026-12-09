@@ -26,5 +26,5 @@ Educational project: RL (GRPO) on a small LLM, learning the Countdown number puz
 
 ## Status / next steps
 1. Done: environment, evaluate.py, train.py (all smoke-tested on CPU); local baseline in outputs/baseline_0.8B.txt.
-2. Next: push to a public GitHub repo (needs `gh auth login`), then write the Kaggle notebook (git clone → install → baseline on 100 puzzles → train → evaluate).
+2. Repo is public at github.com/JohannesSeikowsky/reinforcement-learning-try (push via SSH; gh CLI login is expired). kaggle_notebook.ipynb: clone → install → baseline (100 puzzles) → 5-step speed test → train → evaluate. Kaggle imports it via File → Import Notebook with the GitHub link to the .ipynb file, not the repo URL.
 3. Optional, not yet decided: a GSM8K transfer test before and after training.

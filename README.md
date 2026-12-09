@@ -34,6 +34,10 @@ python evaluate.py --number-count 4 --num-puzzles 100 --adapter outputs/run/fina
 
 Use `--model Qwen/Qwen3.5-2B` to try the larger model.
 
+## Running on Kaggle
+
+In a new Kaggle notebook, choose **File → Import Notebook** and paste the link to `kaggle_notebook.ipynb` in this repo. Then set *Accelerator → GPU T4 x2* and *Internet → On*, and run the cells from top to bottom.
+
 ## Hardware
 
 Training needs a GPU. A free Kaggle or Colab T4 (16 GB) is enough. CPUs are fine for tests and small evaluations, but too slow for training.
