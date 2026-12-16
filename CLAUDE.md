@@ -28,3 +28,5 @@ Educational project: RL (GRPO) on a small LLM, learning the Countdown number puz
 1. Done: environment, evaluate.py, train.py (all smoke-tested on CPU); local baseline in outputs/baseline_0.8B.txt.
 2. Repo is public at github.com/JohannesSeikowsky/reinforcement-learning-try (push via SSH; gh CLI login is expired). kaggle_notebook.ipynb: clone → install → baseline (100 puzzles) → 5-step speed test → train → evaluate. Kaggle imports it via File → Import Notebook with the GitHub link to the .ipynb file, not the repo URL.
 3. Optional, not yet decided: a GSM8K transfer test before and after training.
+4. Kaggle baseline (100 puzzles, greedy, fp16 T4): at 512 tokens, 3-num 49% and 4-num 21%; at 2048 tokens, 4-num 43%. So most failures were truncation, not lack of ability. Remaining failures are mostly repetition loops. The token limit for training is not yet chosen; the before and after evals must use the same limit.
+5. Fast kernels (causal-conv1d, flash-linear-attention) are not installed on Kaggle yet. causal-conv1d compiles from source (very slow). Next try: flash-linear-attention alone.
