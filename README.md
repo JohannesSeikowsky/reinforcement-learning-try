@@ -44,7 +44,7 @@ Training needs a GPU. A free Kaggle or Colab T4 (16 GB) is enough. CPUs are fine
 
 ## Results so far
 
-A rough baseline for the untrained Qwen3.5-0.8B (20 puzzles each, 512-token limit):
+A rough baseline for the untrained Qwen3.5-0.8B (20 puzzles each, 512-token limit; on Kaggle with 100 puzzles: 4 numbers 21% at 512 tokens, 43% at 2048):
 
 | Puzzle size | Solved |
 |---|---|

@@ -22,7 +22,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--steps", type=int, default=300)
     parser.add_argument("--puzzles-per-step", type=int, default=2)
     parser.add_argument("--group-size", type=int, default=8, help="attempts generated per puzzle")
-    parser.add_argument("--max-completion-length", type=int, default=512)
+    parser.add_argument("--max-completion-length", type=int, default=1024)
     parser.add_argument("--learning-rate", type=float, default=1e-5)
     parser.add_argument("--save-steps", type=int, default=50)
     return parser.parse_args()

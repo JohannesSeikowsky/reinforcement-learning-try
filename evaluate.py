@@ -18,7 +18,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--number-count", type=int, default=4, help="numbers per puzzle (difficulty)")
     parser.add_argument("--num-puzzles", type=int, default=100)
     parser.add_argument("--batch-size", type=int, default=16)
-    parser.add_argument("--max-new-tokens", type=int, default=512)
+    parser.add_argument("--max-new-tokens", type=int, default=1024)
     return parser.parse_args()
 
 
